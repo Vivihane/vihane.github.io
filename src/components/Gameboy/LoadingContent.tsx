@@ -17,7 +17,7 @@ export default function LoadingContent({
       aria-label={`${message} : ${percentage} %`}
     >
       <div className="grid w-[min(20rem,80%)] gap-3">
-        <span className="font-mono text-[0.7rem] font-bold uppercase tracking-[0.1em] text-[#a12d68]">
+        <span className="font-mono text-sm font-bold uppercase tracking-[0.08em] text-[#a12d68] md:text-base">
           Initialisation
         </span>
         <strong
@@ -39,7 +39,7 @@ export default function LoadingContent({
             style={{ transform: `scaleX(${percentage / 100})` }}
           />
         </div>
-        <span className="font-mono text-[0.7rem] font-bold uppercase tracking-[0.04em] text-[#704056]">
+        <span className="font-mono text-sm font-bold uppercase tracking-[0.04em] text-[#704056] md:text-base">
           {message}
         </span>
       </div>

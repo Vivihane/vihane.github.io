@@ -67,16 +67,16 @@ function App() {
     <main className="grid min-h-screen place-items-center overflow-hidden bg-gradient-to-br from-[#fce9f2] via-[#f4cfe1] to-[#f2bfd9] p-5 md:p-16">
       <section className="grid w-full items-center gap-8 md:grid-cols-[0.9fr_1.1fr] lg:gap-16">
         <div className="relative z-10 text-left">
-          <p className="mb-4 text-[11px] font-bold uppercase tracking-[0.18em] text-[#a12d68]">
+          <p className="mb-4 text-sm font-bold uppercase tracking-[0.14em] text-[#a12d68] md:text-base">
             Portfolio · 42 Paris student
           </p>
           <h1 className="m-0 max-w-[10ch] text-5xl font-black leading-none tracking-[-0.08em] text-[#25121d] md:text-7xl lg:text-8xl">
             Bienvenue
           </h1>
-          <p className="mt-7 max-w-xl text-base leading-8 text-[#654454] md:text-xl">
+          <p className="mt-7 max-w-xl text-lg leading-8 text-[#654454] md:text-2xl md:leading-10">
             Je suis une développeuse passionnée par la création d'expériences interactives et immersives. Découvrez mes projets et mon parcours à travers ce portfolio.
           </p>
-          <p className="mt-6 inline-flex rounded-full border border-[#57223d29] bg-white/40 px-4 py-2 font-mono text-[11px] font-semibold uppercase tracking-[0.12em] text-[#704056]">
+          <p className="mt-6 inline-flex rounded-full border border-[#57223d29] bg-white/40 px-5 py-3 font-mono text-sm font-semibold uppercase tracking-[0.08em] text-[#704056] md:text-base">
             Fais glisser la console pour l'observer en 3D.
           </p>
         </div>
@@ -98,17 +98,17 @@ function App() {
           ) : (
             <div className="absolute inset-0 flex items-center justify-center bg-gradient-to-br from-white/80 via-white/20 to-[#f4bfd9]/30 p-6 text-center text-[#4f3041]">
               <div className="max-w-xs">
-                <p className="mb-2 font-mono text-[11px] font-bold uppercase tracking-[0.12em] text-[#a12d68]">
+                <p className="mb-3 font-mono text-sm font-bold uppercase tracking-[0.1em] text-[#a12d68]">
                   Prototype 01
                 </p>
-                <p className="font-mono text-sm leading-relaxed text-[#704056]">
+                <p className="font-mono text-lg leading-relaxed text-[#704056]">
                   Vue 3D optimisée pour les écrans plus grands.
                 </p>
               </div>
             </div>
           )}
 
-          <span className="pointer-events-none absolute bottom-5 right-5 rounded-lg bg-[#2b1721] px-3 py-2 font-mono text-[10px] font-bold uppercase tracking-[0.12em] text-white">
+          <span className="pointer-events-none absolute bottom-5 right-5 rounded-lg bg-[#2b1721] px-4 py-2.5 font-mono text-sm font-bold uppercase tracking-[0.08em] text-white">
             Prototype 01
           </span>
         </div>

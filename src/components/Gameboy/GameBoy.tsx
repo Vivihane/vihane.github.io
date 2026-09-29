@@ -50,24 +50,24 @@ function drawProjectScreen(context: CanvasRenderingContext2D, project: Project) 
   context.stroke();
 
   context.fillStyle = "#d7efd6";
-  context.font = "bold 24px monospace";
+  context.font = "bold 32px monospace";
   context.fillText("PROJECT", 194, 102);
   context.textAlign = "right";
   context.fillText(project.year, 846, 102);
   context.textAlign = "left";
   context.fillStyle = "#ffffff";
-  context.font = "bold 54px sans-serif";
+  context.font = "bold 72px sans-serif";
   context.fillText(project.title, 194, 186, 610);
   context.fillStyle = "#f4f7e8";
-  context.font = "30px sans-serif";
-  wrapText(context, project.description, 194, 258, 610, 44);
+  context.font = "40px sans-serif";
+  wrapText(context, project.description, 194, 278, 610, 54);
 
   context.fillStyle = "rgba(255, 255, 255, 0.12)";
-  roundedRect(context, 194, 548, 610, 58, 29);
+  roundedRect(context, 194, 532, 610, 74, 37);
   context.fill();
   context.fillStyle = "#f4f7e8";
-  context.font = "bold 20px monospace";
-  context.fillText(project.stack.toUpperCase(), 220, 585, 560);
+  context.font = "bold 27px monospace";
+  context.fillText(project.stack.toUpperCase(), 220, 580, 560);
 
   context.fillStyle = "#d8e6c8";
   for (const centerX of [76, 964]) {
